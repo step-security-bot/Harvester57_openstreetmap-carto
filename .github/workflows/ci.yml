@@ -2,6 +2,9 @@ name: CI
 on:
   - push
   - pull_request
+permissions:
+  contents: read
+
 jobs:
   syntax:
     runs-on: ubuntu-22.04
